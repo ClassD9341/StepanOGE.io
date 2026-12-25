@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Репетитор по математике Степан: 6–9 классы и ОГЭ</title>
+<meta name="description" content="Онлайн-помощь по математике ученикам 6–9 классов и подготовка к ОГЭ. Бесплатный пробный урок, занятие 60 минут за 500 ₽.">
+<meta property="og:title" content="Степан | Математика">
+<meta property="og:description" content="Математика может быть понятной. Первый урок бесплатно.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#F6F8FC;--card:#fff;--ink:#202B3C;--head:#14213D;--soft:#EAF2FF;--line:#dbe5f5;--blue:#3979D9;--axis:#1f2937;--grid:#cbd5e1;--curve-red:#c95b5b;--curve-blue:#3b76c4;--edge:clamp(12px,3.5vw,48px)}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1729;--card:#18233b;--ink:#dce4f2;--head:#fff;--soft:#203050;--line:#2c3c60;--axis:#e2e8f0;--grid:#334155;--curve-red:#e07a7a;--curve-blue:#6ea3eb}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:16px/1.6 Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-wrap:anywhere}
+h1,h2,h3{color:var(--head);line-height:1.2}
+h1{font-size:clamp(2.1rem,7vw,3.8rem);font-weight:800}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:28px}
+h3{font-size:1.1rem;margin-bottom:8px}
+a{color:var(--blue)}
+.wrap{width:min(1120px,100% - 32px);margin:auto}
+section{padding:56px 0}
+header{position:sticky;top:0;z-index:9;background:var(--card);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
+.logo{font-weight:800;color:var(--head);text-decoration:none;font-size:.85rem;margin-right:auto}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--card);padding:8px 16px;border-bottom:1px solid var(--line)}
+nav.open{display:block}
+nav a{display:block;padding:10px;color:var(--ink);text-decoration:none}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:2px solid var(--blue);border-radius:12px;padding:12px 20px;font:600 1rem Manrope,sans-serif;text-decoration:none;text-align:center;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #3979d955}
+.ghost{background:none;color:var(--blue)}
+header .btn{padding:6px 12px;font-size:.85rem}
+#burger{font-size:1.4rem;background:none;border:0;color:var(--head);width:44px;height:44px;cursor:pointer}
+@media(max-width:400px){header .btn{display:none}}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 6px 24px #14213d0d;transition:transform .2s,border-color .2s,opacity .5s}
+.card:hover{transform:translateY(-5px);border-color:var(--blue)}
+.ico{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:var(--soft);color:var(--blue);font-size:1.4rem;font-weight:800;margin-bottom:14px}
+.two{display:grid;gap:36px;align-items:center}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.lead{font-size:1.15rem;margin-top:18px;max-width:34em}
+.graph-box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 6px 24px #14213d0d;width:100%;max-width:460px;justify-self:center}
+.graph-box svg{width:100%;height:auto;display:block}
+.graph-caption{margin-top:10px;text-align:center;font-size:.95rem;color:var(--axis)}
+svg{width:100%;height:auto;max-width:460px;justify-self:center}
+.facts{margin-top:40px}
+.soft{background:var(--soft)}
+.price{display:flex;flex-direction:column;gap:12px}
+.price b{font-size:3rem;color:var(--head)}
+.price ul{padding-left:20px;flex:1}
+.tag{align-self:start;background:#dcf5e4;color:#14612f;border-radius:99px;padding:4px 14px;font-weight:800}
+.steps{list-style:none;padding:0;display:grid;gap:24px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-left:64px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800}
+.steps li:not(:last-child):after{content:"";position:absolute;left:22px;top:46px;bottom:-24px;border-left:2px solid var(--blue)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+summary{padding:18px;font-weight:600;cursor:pointer}
+details p{padding:0 18px 18px}
+#zapis{background:#14213D;color:#fff}
+#zapis h2{color:#fff}
+footer{padding:24px var(--edge) 90px;border-top:1px solid var(--line);width:100%}
+.legal{width:100%;max-width:none;font-size:clamp(.78rem,1.4vw,.95rem);line-height:1.55;opacity:.85;text-align:justify;hyphens:auto}
+#up{position:fixed;right:16px;bottom:16px;width:48px;height:48px;padding:0;display:none}
+.js .reveal{opacity:0;transform:translateY(20px)}
+.js .reveal.in{opacity:1;transform:none}
+.js .card.in:hover{transform:translateY(-5px)}
+@media(min-width:800px){.two{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(4,1fr)}.steps li{padding:62px 0 0}.steps li:not(:last-child):after{left:46px;right:-24px;top:22px;bottom:auto;border:0;border-top:2px solid var(--blue)}}
+@media(min-width:960px){#burger{display:none}nav{display:flex;position:static;border:0;padding:0}nav.open{display:flex}nav a{padding:8px;font-size:.92rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top">СТЕПАН | МАТЕМАТИКА</a>
+<nav id="nav" aria-label="Основная навигация"><a href="#top">Главная</a><a href="#about">Обо мне</a><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#faq">FAQ</a><a href="#zapis">Контакты</a></nav>
+<a class="btn" href="#zapis">Записаться</a>
+<button id="burger" aria-label="Меню" aria-controls="nav" aria-expanded="false">☰</button>
+</div></header>
+<main id="top">
+<section><div class="wrap">
+<div class="two">
+<div><h1>Математика может быть понятной</h1>
+<p class="lead">Помогаю ученикам 6–9 классов разобраться в математике, устранить пробелы в знаниях и уверенно подготовиться к ОГЭ.</p>
+<p class="lead"><strong>Занятия проходят онлайн, по видеосвязи.</strong></p>
+<div class="btns"><a class="btn" href="#zapis">Записаться на бесплатный урок</a><a class="btn ghost" href="#services">Посмотреть услуги</a></div></div>
+
+<figure class="graph-box">
+<svg id="plot" viewBox="0 0 420 320" role="img" aria-label="Координатная плоскость с параболой y = x^2 - 2x + 3 и прямой y = x + 3">
+  <defs>
+    <clipPath id="plot-clip">
+      <rect x="44" y="20" width="352" height="248"/>
+    </clipPath>
+  </defs>
+  <g id="grid-lines" stroke="var(--grid)" stroke-width="1" opacity=".55"></g>
+  <g stroke="var(--axis)" stroke-width="1.8" fill="none">
+    <line x1="44" y1="268" x2="400" y2="268"/>
+    <polyline points="393,263 401,268 393,273"/>
+    <line x1="114" y1="290" x2="114" y2="16"/>
+    <polyline points="109,23 114,15 119,23"/>
+  </g>
+  <g fill="var(--axis)" font-size="13" font-weight="600">
+    <text x="396" y="286">x</text>
+    <text x="126" y="25">y</text>
+    <text x="99" y="284">0</text>
+    <text x="230" y="284">3</text>
+  </g>
+  <g clip-path="url(#plot-clip)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path id="parabola-path" stroke="var(--curve-red)" stroke-width="3"/>
+    <line id="line-path" stroke="var(--curve-blue)" stroke-width="2.8"/>
+  </g>
+  <circle id="pt-1" r="4.5" fill="var(--axis)"/>
+  <circle id="pt-2" r="4.5" fill="var(--axis)"/>
+  <g fill="var(--axis)" font-size="12.5" font-weight="600">
+    <text x="126" y="162">x₁ = 0</text>
+    <text x="246" y="42">x₂ = 3</text>
+  </g>
+  <text x="252" y="76" fill="var(--curve-red)" font-size="14" font-weight="700">y = x² − 2x + 3</text>
+  <text x="268" y="106" fill="var(--curve-blue)" font-size="14" font-weight="700">y = x + 3</text>
+</svg>
+<figcaption class="graph-caption">Пересечение параболы и прямой: x₁ = 0 и x₂ = 3</figcaption>
+</figure>
+</div>
+<div class="grid facts">
+<div class="card"><h3>ОГЭ по математике</h3><p>Оценка 5</p></div>
+<div class="card"><h3>ЕГЭ по математике</h3><p>Пробники 70+ баллов</p></div>
+<div class="card"><h3>Индивидуальный подход</h3><p>К каждому ученику</p></div>
+</div></div></section>
+
+<section id="about" class="soft"><div class="wrap two">
+<div><h2>Давайте знакомиться!</h2>
+<p>Здравствуйте! Меня зовут Степан, мне 17 лет. Я учусь в 11 классе и занимаюсь математикой на углублённом уровне.</p><br>
+<p>Сам ОГЭ по математике сдал на отлично (оценка 5), а пробные экзамены ЕГЭ сейчас пишу на 70+ баллов.</p><br>
+<p>Решил попробовать себя в репетиторстве, потому что мне нравится математика и я умею объяснять сложные темы простым и понятным языком.</p><br>
+<p>Я понимаю, с какими трудностями сталкиваются школьники, поскольку сам недавно изучал эти темы. Поэтому стараюсь не просто показывать готовые решения, а помогать ученику самостоятельно разобраться в материале.</p></div>
+<svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="140" fill="#3979D9"/><path d="M60 215L150 60L240 215Z" fill="none" stroke="#fff" stroke-width="6"/><circle cx="150" cy="163" r="52" fill="none" stroke="#EAF2FF" stroke-width="4"/><text x="150" y="182" text-anchor="middle" font-size="56" fill="#fff">π</text></svg>
+</div></section>
+
+<section id="services"><div class="wrap"><h2>Чем я могу помочь?</h2><div class="grid">
+<article class="card service"><span class="ico">✓</span><h3>Подготовка к ОГЭ по математике</h3><p>Разбор экзаменационных заданий, повторение основных тем, решение вариантов и подготовка к формату экзамена.</p></article>
+<article class="card service"><span class="ico">△</span><h3>Помощь со школьной программой</h3><p>Объяснение алгебры и геометрии за 6–9 классы, разбор непонятных тем и закрепление материала.</p></article>
+<article class="card service"><span class="ico">✎</span><h3>Разбор домашнего задания</h3><p>Совместное выполнение и подробное объяснение домашних заданий, чтобы ученик понимал, как решать задачи самостоятельно.</p></article>
+<article class="card service"><span class="ico">◔</span><h3>Устранение пробелов в знаниях</h3><p>Поиск слабых мест в математике и постепенное восстановление знаний по необходимым темам.</p></article>
+<article class="card service"><span class="ico">∑</span><h3>Подготовка к контрольным работам</h3><p>Повторение нужного материала, решение типовых заданий и подготовка к проверочным работам.</p></article>
+<article class="card service"><span class="ico">√</span><h3>Разбор сложных задач</h3><p>Помощь с нестандартными примерами, задачами повышенной сложности и заданиями, вызывающими затруднения.</p></article>
+</div></div></section>
+
+<section class="soft"><div class="wrap"><h2>Почему стоит заниматься со мной?</h2><div class="grid">
+<div class="card"><h3>Понятные объяснения</h3><p>Объясняю материал простым языком, без лишних сложных терминов.</p></div>
+<div class="card"><h3>Индивидуальный подход</h3><p>Учитываю уровень подготовки и цели ученика.</p></div>
+<div class="card"><h3>Упор на понимание</h3><p>Не просто показываю решение, а объясняю логику.</p></div>
+<div class="card"><h3>Знакомство с форматом ОГЭ</h3><p>Сам сдавал экзамен и знаю особенности его заданий.</p></div>
+</div></div></section>
+
+<section id="prices"><div class="wrap"><h2>Простые и понятные цены</h2><div class="grid">
+<div class="card price"><span class="tag">Бесплатно</span><h3>Бесплатный пробный урок</h3><p><b>0 ₽</b> / 45 минут</p><ul><li>Знакомство</li><li>Обсуждение целей</li><li>Определение трудностей</li><li>Знакомство с форматом занятий</li></ul><a class="btn" href="#zapis">Записаться на бесплатный урок</a></div>
+<div class="card price"><h3>Индивидуальное занятие</h3><p><b>500 ₽</b> / 60 минут</p><ul><li>Индивидуальное объяснение материала</li><li>Решение практических заданий</li><li>Разбор ошибок</li><li>Закрепление изученной темы</li></ul><a class="btn ghost" href="#zapis">Записаться</a></div>
+</div><p class="lead">Любая услуга стоит одинаково: 500 рублей за одно занятие продолжительностью 60 минут.</p></div></section>
+
+<section class="soft"><div class="wrap"><h2>Как проходят занятия?</h2><ol class="steps">
+<li><h3>Знакомство</h3>Обсуждаем цели и трудности.</li>
+<li><h3>Объяснение</h3>Изучаем нужную тему.</li>
+<li><h3>Практика</h3>Решаем задачи и разбираем ошибки.</li>
+<li><h3>Закрепление</h3>Проверяем, насколько хорошо усвоен материал.</li>
+</ol>
+<div class="card" style="margin-top:32px"><h3>Что нужно для онлайн-занятия</h3><ul style="padding-left:20px"><li>Тетрадь и ручка.</li><li>Стабильный интернет и телефон, чтобы хорошо было видно экран.</li><li>Отдельная камера не нужна — главное, чтобы ученик чётко видел, что происходит на моём экране.</li></ul></div></div></section>
+
+<section id="faq"><div class="wrap"><h2>Часто задаваемые вопросы</h2>
+<details><summary>С какими классами ты работаешь?</summary><p>Работаю с учениками 6–9 классов: помогаю с алгеброй и геометрией по школьной программе, а также с подготовкой к ОГЭ.</p></details>
+<details><summary>Как проходят занятия?</summary><p>Все занятия проходят онлайн. Я объясняю тему, затем ученик решает задачи сам, а мы вместе разбираем ошибки. Как подключиться, договоримся перед первым уроком.</p></details>
+<details><summary>Что нужно для занятия?</summary><p>Тетрадь, ручка, стабильный интернет и телефон для хорошей видимости. Занятия проходят онлайн — отдельная камера не нужна, главное, чтобы ученику было хорошо видно, что происходит у меня на экране.</p></details>
+<details><summary>Можно ли подготовиться к ОГЭ с нуля?</summary><p>Да. Сначала определим текущий уровень и найдём пробелы. Затем будем по порядку разбирать темы и типы заданий, а после этого решать варианты целиком.</p></details>
+<details><summary>Сколько стоит занятие?</summary><p>Обычное занятие длится 60 минут и стоит 500 рублей независимо от услуги. Первый пробный урок длится 45 минут и проходит бесплатно.</p></details>
+<details><summary>Можно ли просто разобрать домашнее задание?</summary><p>Да. Можно посвятить занятие домашней работе: я не просто дам ответы, а объясню ход решения, чтобы похожие задачи получалось решать самостоятельно.</p></details>
+<details><summary>Как проходит первое занятие?</summary><p>Знакомимся, обсуждаем цели, решаем несколько заданий, чтобы понять уровень, определяем трудные темы и выбираем план. Это бесплатно и ни к чему не обязывает.</p></details>
+<details><summary>Как записаться?</summary><p>Напишите мне в Telegram или МАКС по кнопкам ниже. Укажите класс, с чем нужна помощь и удобное время.</p></details>
+</div></section>
+
+<section id="zapis"><div class="wrap">
+<h2>Готовы разобраться в математике?</h2>
+<p>Начните с бесплатного пробного занятия! Познакомимся, обсудим цели и определим, чем я смогу помочь.</p>
+<p class="btns"><a class="btn" href="https://t.me/class_d9341" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn" href="https://max.ru/u/f9LHodD0cOK430a-zgmU27cH58zb-Efof9VE_1BpWUFPedqdTRgZf3GAPaE" target="_blank" rel="noopener">Написать в МАКС</a></p>
+</div></section>
+</main>
+<footer>
+<p class="legal">Заходя на этот сайт и переходя в мессенджеры, вы соглашаетесь с обработкой персональных данных в объёме, необходимом для обратной связи и организации занятий. Если ученику ещё нет 18 лет, заявку и обращение направляют родители или законные представители либо с их согласия.</p>
+</footer>
+<a id="up" class="btn" href="#top" aria-label="Наверх"><span style="line-height:44px">↑</span></a>
+<script>
+const $ = s => document.querySelector(s), all = s => document.querySelectorAll(s);
+const nav = $('#nav'), burger = $('#burger');
+
+function menu(open) { nav.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); }
+burger.onclick = () => menu(!nav.classList.contains('open'));
+nav.onclick = () => menu(false);
+addEventListener('keydown', e => e.key === 'Escape' && menu(false));
+addEventListener('scroll', () => $('#up').style.display = scrollY > 500 ? 'block' : 'none', {passive: true});
+
+if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver(list => list.forEach(x => {
+    if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); }
+  }));
+  all('.card, h2, .steps li, details').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+}
+
+(function drawPlot() {
+  const ox = 114, oy = 268, sx = 40, sy = 36;
+  const toX = x => ox + x * sx;
+  const toY = y => oy - y * sy;
+
+  const grid = $('#grid-lines');
+  for (let x = -2; x <= 7; x++) {
+    const px = toX(x);
+    grid.insertAdjacentHTML('beforeend', `<line x1="${px}" y1="20" x2="${px}" y2="268"/>`);
+  }
+  for (let y = 0; y <= 6; y++) {
+    const py = toY(y);
+    grid.insertAdjacentHTML('beforeend', `<line x1="44" y1="${py}" x2="396" y2="${py}"/>`);
+  }
+
+  const pts = [];
+  for (let x = -2; x <= 4.6; x += 0.05) {
+    const y = x * x - 2 * x + 3;
+    pts.push(`${pts.length ? 'L' : 'M'} ${toX(x).toFixed(2)} ${toY(y).toFixed(2)}`);
+  }
+  $('#parabola-path').setAttribute('d', pts.join(' '));
+
+  const line = $('#line-path');
+  line.setAttribute('x1', toX(-2));
+  line.setAttribute('y1', toY(-2 + 3));
+  line.setAttribute('x2', toX(6.5));
+  line.setAttribute('y2', toY(6.5 + 3));
+
+  const p1 = $('#pt-1'), p2 = $('#pt-2');
+  p1.setAttribute('cx', toX(0)); p1.setAttribute('cy', toY(3));
+  p2.setAttribute('cx', toX(3)); p2.setAttribute('cy', toY(6));
+})();
+</script>
+</body>
+</html>
